@@ -156,6 +156,17 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font:4
       <li>Reminders can be triggered manually or scheduled, and sent by SMS and voice call.</li></ul>
       <p>Pandas processes the Excel data, Django runs the application, Celery schedules background tasks through a Redis queue, and Twilio delivers the notifications.</p>
       <div class="chips"><span>Python</span><span>Django</span><span>Pandas</span><span>Celery</span><span>Redis</span><span>Twilio (SMS &amp; voice)</span><span>Excel import</span></div></article>
+    <article class="card c6 rv"><span class="kind">MLOps · Time series · 2026</span><h3>GridCast Maroc — Day-ahead electricity load forecasting</h3>
+      <p>An end-to-end MLOps platform that forecasts the next 24 hours of electricity load for 7 Moroccan series (Tétouan, Laâyoune, Boujdour, Foum El Oued, Marrakech). Every model beats the J−7 baseline, with a best walk-forward MAPE of 3.5%.</p>
+      <div class="pipe"><span>DVC data</span><i>→</i><span>MLflow training</span><i>→</i><span>Quality gates &amp; registry</span><i>→</i><span>Prefect</span><i>→</i><span>FastAPI · Kubernetes</span><i>→</i><span>Drift detection</span></div>
+      <p>Models are promoted only when they beat the current champion. Deployments use zero-downtime rolling updates with rollback, and drift is tested by replaying production data with a heat wave. Forecasts are served to a Flutter app and Node-RED.</p>
+      <div class="chips"><span>Python</span><span>DVC</span><span>MLflow</span><span>FLAML</span><span>H2O</span><span>Prefect</span><span>FastAPI</span><span>Docker</span><span>Kubernetes</span><span>Flutter</span><a class="btn p" href="https://github.com/Aymanhamm/gridcast-maroc" target="_blank" rel="noopener">View code →</a></div></article>
+    <article class="card c3 rv"><span class="kind">Big Data · Streaming · 2026</span><h3>Big Data platform for a multi-tenant SaaS</h3>
+      <p>Near real-time analytics: Kafka streams orders into Spark Structured Streaming, which writes a bronze → silver → gold Delta Lake on MinIO. Graph analysis runs in GraphFrames and GraphX, and the results feed a Next.js dashboard. Built as a two-person team.</p>
+      <div class="chips"><span>Kafka</span><span>Spark 3.5</span><span>Delta Lake</span><span>MinIO</span><span>GraphX</span><span>Next.js</span><a class="btn p" href="https://github.com/Aymanhamm/saas-bigdata-platform" target="_blank" rel="noopener">View code →</a></div></article>
+    <article class="card c3 rv"><span class="kind">LLM · Automation · 2026</span><h3>Invoice AI — Invoice processing with human review</h3>
+      <p>OCR plus regex extraction, with a local LLM (Qwen 2.5) called only when business rules fail. Checks for Moroccan ICE and VAT and an anti-hallucination test route each invoice to auto-approval or human review, all orchestrated by n8n. The hybrid setup raised field accuracy from 76% to 92%, with zero errors among auto-approved invoices.</p>
+      <div class="chips"><span>Tesseract</span><span>Ollama</span><span>FastAPI</span><span>Streamlit</span><span>n8n</span><span>Docker</span><a class="btn p" href="https://github.com/Aymanhamm/invoice-ai" target="_blank" rel="noopener">View code →</a></div></article>
     <article class="card c3 rv"><span class="kind">LLM · RAG · Agents</span><h3>Multi-agent code review</h3>
       <p>A multi-agent architecture that reviews code, backed by a RAG pipeline over technical documentation. Open-source LLMs via Ollama, with n8n workflows and Google Sheets to automate code-quality scoring.</p>
       <div class="chips"><span>Ollama</span><span>n8n</span><span>RAG</span><span>Google Sheets</span></div></article>
@@ -196,7 +207,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font:4
     <div class="card c2 rv"><h3>Data &amp; ML</h3><div class="chips"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>SQL</span><span>SQLite</span></div></div>
     <div class="card c2 rv"><h3>Deep learning</h3><div class="chips"><span>PyTorch</span><span>CNNs</span><span>Computer vision</span></div></div>
     <div class="card c2 rv"><h3>LLM &amp; generative AI</h3><div class="chips"><span>RAG</span><span>LLMs</span><span>AI agents</span><span>Multi-agent systems</span><span>Prompt engineering</span><span>Reranking</span><span>Ollama</span></div></div>
-    <div class="card c3 rv"><h3>Automation &amp; backend</h3><div class="chips"><span>FastAPI</span><span>Django</span><span>Celery</span><span>Redis</span><span>n8n</span><span>Docker</span><span>JWT</span><span>Clean Architecture</span></div></div>
+    <div class="card c3 rv"><h3>Automation &amp; backend</h3><div class="chips"><span>FastAPI</span><span>Django</span><span>Celery</span><span>Redis</span><span>n8n</span><span>Docker</span><span>JWT</span><span>Clean Architecture</span><span>Kubernetes</span><span>MLflow</span><span>DVC</span><span>Kafka</span><span>Spark</span></div></div>
     <div class="card c3 rv"><h3>Languages</h3><div class="chips"><span>Python</span><span>Java</span><span>JavaScript (Node.js)</span><span>C++</span></div><p style="margin-top:6px">Arabic (native) · English (fluent) · French (fluent)</p></div>
   </div>
 </div></section>
